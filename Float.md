@@ -65,7 +65,7 @@
 ```
 De esta manera, nos quedaría así:
 
-```html
+
 <!doctype html>
 <html lang="en">
 <head>
