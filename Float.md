@@ -67,3 +67,5 @@ De esta manera, nos quedaría así:
 
 [Resultado ](http://indinet.es/codiad/workspace/tamara/CSS/float.html)
 
+![](http://indinet.es/codiad/workspace/tamara/CSS/float.html)
+
