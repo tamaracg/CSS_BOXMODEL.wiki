@@ -64,7 +64,6 @@
 </html>
 ```
 De esta manera, nos quedaría así:
-```html
+```
 [Resultado ](http://indinet.es/codiad/workspace/tamara/CSS/float.html)
 
-```
