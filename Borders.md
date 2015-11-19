@@ -42,3 +42,4 @@ Ejemplo:
 **El resultado quedaría de esta manera**
 ```img
 ![Resultado](http://indinet.es/codiad/workspace/tamara/CSS/borders.html)
+```
