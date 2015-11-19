@@ -32,16 +32,15 @@ Ejemplo:
 	
 </body>
 </html>
-```
 
 **Tipos de bordes:**
 1. border-top.
 2. border-right.
 3. border-bottom.
 4. border-left.
+```
 
 **El resultado quedaría de esta manera**
 
 [Resultado](http://indinet.es/codiad/workspace/tamara/CSS/borders.html)
 
-[img](http://indinet.es/codiad/workspace/tamara/CSS/borders.html)
