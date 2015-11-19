@@ -40,6 +40,5 @@ Ejemplo:
 4. border-left.
 
 **El resultado quedaría de esta manera**
-```html
+
 [Resultado](http://indinet.es/codiad/workspace/tamara/CSS/borders.html)
-```
