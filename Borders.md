@@ -42,3 +42,5 @@ Ejemplo:
 **El resultado quedaría de esta manera**
 
 [Resultado](http://indinet.es/codiad/workspace/tamara/CSS/borders.html)
+
+![img](http://indinet.es/codiad/workspace/tamara/CSS/borders.html)
