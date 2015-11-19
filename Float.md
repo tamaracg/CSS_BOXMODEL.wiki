@@ -1,4 +1,4 @@
-#Float sirve para mover las cajas flotantes de un lugar a otro de manera que pueden quedar:
+**Float sirve para mover las cajas flotantes de un lugar a otro de manera que pueden quedar:**
 
 * verticales
 * horizontales
@@ -62,3 +62,4 @@
 	
 </body>
 </html>
+```
